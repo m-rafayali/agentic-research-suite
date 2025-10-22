@@ -1,4 +1,3 @@
-```markdown
 # 🤖 Agentic Research Suite
 
 A **multi-agent autonomous research system** powered by **OpenAI’s latest Agent SDK**.  
@@ -42,7 +41,7 @@ It orchestrates multiple specialized agents to handle different stages of the re
 ├── research_manager.py    # Optional research coordinator for UI or workflow logic
 ├── requirements.txt       # Python dependencies
 
-````
+```
 
 ---
 
