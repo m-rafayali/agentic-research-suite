@@ -1,11 +1,11 @@
-# 🤖 Agentic Research Suite
+#  Agentic Research Suite
 
 A **multi-agent autonomous research system** powered by **OpenAI’s latest Agent SDK**.  
 This suite simulates a complete, end-to-end research pipeline — from planning intelligent searches to conducting deep web research, synthesizing structured long-form reports, and sending final outputs via email — **all automatically**.
 
 ---
 
-## 🚀 Overview
+##  Overview
 
 **Agentic Research Suite** is designed to automate the process of research and reporting using AI agents.  
 It orchestrates multiple specialized agents to handle different stages of the research workflow, allowing fully autonomous, hands-free knowledge generation.
@@ -19,17 +19,17 @@ It orchestrates multiple specialized agents to handle different stages of the re
 
 ---
 
-## 🧩 Features
+##  Features
 
-- 🔍 **Search Agent:** Performs low-context, cost-efficient web searches using `WebSearchTool`.  
-- 🧠 **Planner Agent:** Creates structured and focused search strategies using `Pydantic` models.  
-- ✍️ **Writer Agent:** Generates detailed, structured markdown reports with summaries and suggested follow-up topics.  
-- 📧 **Email Agent:** Formats and sends reports via **SendGrid**, supporting HTML output.  
-- 🪄 **Research Manager:** Coordinates the workflow between agents, enabling customizable pipelines.  
+-  **Search Agent:** Performs low-context, cost-efficient web searches using `WebSearchTool`.  
+-  **Planner Agent:** Creates structured and focused search strategies using `Pydantic` models.  
+-  **Writer Agent:** Generates detailed, structured markdown reports with summaries and suggested follow-up topics.  
+-  **Email Agent:** Formats and sends reports via **SendGrid**, supporting HTML output.  
+-  **Research Manager:** Coordinates the workflow between agents, enabling customizable pipelines.  
 
 ---
 
-## 🗂️ File Structure
+##  File Structure
 
 ```
 
@@ -45,7 +45,7 @@ It orchestrates multiple specialized agents to handle different stages of the re
 
 ---
 
-## ⚙️ Installation
+##  Installation
 
 ### Prerequisites
 - Python 3.10 or later  
@@ -81,7 +81,7 @@ EMAIL_RECEIVER=recipient@example.com
 
 ---
 
-## ▶️ Usage
+##  Usage
 
 Run the autonomous research pipeline:
 
@@ -100,19 +100,19 @@ The system will:
 
 ---
 
-## 💼 Commercial Impact
+##  Commercial Impact
 
 **Agentic Research Suite** can power a range of real-world applications:
 
-* 📊 Business intelligence and competitive analysis
-* 🔎 Trend detection and market research
-* 🎓 Academic literature summarization
-* 🧩 Automated content creation pipelines
-* 📰 News aggregation and synthesis systems
+*  Business intelligence and competitive analysis
+*  Trend detection and market research
+*  Academic literature summarization
+*  Automated content creation pipelines
+*  News aggregation and synthesis systems
 
 ---
 
-## 🧠 Tech Stack
+##  Tech Stack
 
 * **OpenAI Agent SDK** – Multi-agent orchestration
 * **Pydantic** – Structured output validation
@@ -122,20 +122,20 @@ The system will:
 
 ---
 
-## 🤝 Contributing
+##  Contributing
 
 Contributions are welcome!
 If you’d like to enhance agents, add integrations, or improve automation, please fork the repository and submit a pull request.
 
 ---
 
-## 🪪 License
+##  License
 
 This project is licensed under the **MIT License** – see the [LICENSE](./LICENSE) file for details.
 
 ---
 
-## 🌐 Author
+##  Author
 
 **Muhammad Rafay Ali**
 AI Engineer | Machine Learning & Autonomous Systems Developer
